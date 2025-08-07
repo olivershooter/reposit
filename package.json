@@ -1,0 +1,31 @@
+{
+  "name": "reposit",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/main.ts",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "region": "ts-node src/main.ts region",
+    "monthly": "ts-node src/main.ts monthly",
+    "validate": "ts-node src/main.ts validate",
+    "status": "ts-node src/main.ts status",
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "Oliver",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "csv": "^6.4.1",
+    "postcode": "^5.1.0",
+    "vitest": "^3.2.4"
+  }
+}
